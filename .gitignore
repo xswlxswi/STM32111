@@ -1,0 +1,78 @@
+# Keil MDK 生成的文件
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvopt
+*.uvprojx.bak
+*.uvproj.bak
+*.dep
+*.bak
+*.ddk
+*.edk
+*.lst
+*.lnp
+*.mpf
+*.mpj
+*.obj
+*.omf
+*.plg
+*.rpt
+*.tmp
+*.__i
+*.crf
+*.d
+*.o
+*.axf
+*.tra
+*.htm
+*.html
+*.iex
+*.map
+*.sct
+*.scvd
+
+# 编译输出目录
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+# OBJ目录下的所有文件（你的项目中是编译输出）
+OBJ/*.o
+OBJ/*.obj
+OBJ/*.d
+OBJ/*.crf
+OBJ/*.lst
+OBJ/*.lnp
+OBJ/*.axf
+OBJ/*.elf
+OBJ/*.hex
+OBJ/*.bin
+OBJ/*.map
+
+# 但保留OBJ目录（如果里面有需要的内容）
+# 如果OBJ完全是编译输出，可以取消下面这行的注释
+# OBJ/
+
+# VS Code 设置文件（可选，如果你希望共享设置则保留）
+# .vscode/
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
+*.lnk
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 编辑器备份文件
+*~
+*.swp
+*.swo
+*._*
+
+# 其他
+*.exe
+*.dll
